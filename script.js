@@ -18,9 +18,7 @@
 //         reject("Promise Reject")
 //     }
 
-    
-    
-
+   
 // })
 // myPromise.
 // then((result)=>console.log(result))
